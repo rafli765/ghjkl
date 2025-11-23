@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Biodata Pribadi - Embedded CSS</title>
+    <style>
+      body {
+        font-family: Arial;
+        padding: 20px;
+      }
+      h2 {
+        color: green;
+        text-align: center;
+      }
+      .data {
+        font-size: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Biodata Pribadi</h2>
+
+    <p class="data"><b>Nama:</b> Rafli</p>
+    <p class="data"><b>Nomor:</b> 12345</p>
+    <p class="data"><b>Kelas:</b> XII RPL</p>
+  </body>
+</html>
